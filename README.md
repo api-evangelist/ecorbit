@@ -64,23 +64,79 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ecorbit is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
+Ecorbit operates the ECORBIT T-Market platform, a Korean-language procurement and contract management system for industrial and plant engineering projects. The portal provides functionalities such as bidding, contract signing, order management, and document handling, targeting suppliers and contractors in the manufacturing sector. It includes user authentication, multi‑browser PKI toolkit integration, and various community features like forums and news. The service appears to be managed by the ECORBIT IT team, with contact information for support and password recovery.
 
-**Areas:** Company
+**Areas:** Company · Procurement · B2B · Korean · Industrial
 
 ## Ecorbit on APIs.io
 
 Everything profiled for Ecorbit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ecorbit/](https://apis.io/providers/ecorbit/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ecorbit Domain Security](https://apis.io/security/ecorbit/ecorbit-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://ecorbit.com)
+- [Website](https://partner.ecorbit.com)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/ecorbit/](https://apis.io/providers/ecorbit/).
+**Kin Score 2.2** — minimal · rubric 0.38.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 44.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ecorbit/](https://apis.io/providers/ecorbit/).
 
 ## How this profile is made
 
